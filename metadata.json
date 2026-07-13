@@ -1,0 +1,6 @@
+{
+  "name": "KTU AI Learning Platform",
+  "description": "An AI-powered learning companion for KTU engineering students to learn concepts visually, practice coding, prepare for exams, and track progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
